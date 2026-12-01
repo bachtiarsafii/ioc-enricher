@@ -1,0 +1,8 @@
+# SYNTHETIC indicators only (RFC 5737 documentation IPs, example domains).
+# Hashes are the MD5/SHA256 of the string "synthetic-test".
+203.0.113.50
+198.51.100.23
+example.test
+example.org
+d921ba1dc0dd70dbe71b1bcd936b293f
+40307270bbbb94edcc7002b7a2407f9b79815bcb962fbeb7e66136619f370d2a
